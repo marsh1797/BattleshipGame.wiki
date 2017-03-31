@@ -33,20 +33,23 @@ Team:
 ### 1. Resources Folder
 1.1 animations folder 
 
-	1.1.1 splash.txt - Contains information regarding splash and explosion animation 				   and how many frames its under.
+	1.1.1 splash.txt - Contains information regarding splash and explosion animation and how many frames its under.
 	1.1.2 startup.txt - Contains information of SwinGame splash screen in frames. 
 
 1.2 bundles folder
+
 	1.2.1 FileDialog.txt - Contains information on images, sound effect error sound. 
 	1.2.2 splash.txt - Contains information on loading all resources used by the splash screen.
 
 1.3 fonts folder
+
 	1.3.1 arial.ttf - Arial font
 	1.3.2 cour.ttf - Cour font
 	1.3.3 ffaccess.ttf - ffaccess font		
 	1.3.4 maven_pro_regular - Maven regular font
 
 1.4 images folder
+
 	1.4.1 deploy.jpg - Ship deploy imagen
 	1.4.2 deploy_button_hl.jpg - Deploy button image
 	1.4.2 deploy_dir_button_horiz.jpg - deploy button image
@@ -82,9 +85,11 @@ Team:
 	1.4.32 SwinGameAni.png - Swingame pattern image
 
 1.5 panels folder
-	1.5.1 FileDialog.txt - Contains information related to code and fonts loading and 			         images.
+
+	1.5.1 FileDialog.txt - Contains information related to code and fonts loading and images.
 
 1.6 sounds folder 
+
 	1.6.1 error.wav - Error warning sound
 	1.6.2 hit.wav - explosion sound when got hit 
 	1.6.3 horrordrone.mp3 - Drone sound
