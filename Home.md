@@ -28,15 +28,16 @@ Team:
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/direction.jpg)
 
-##File Listing and Description
-1.Resources Folder
+## File Listing and Description
+
+### 1.Resources Folder
 1.1 animations folder 
 	1.1.1 splash.txt - Contains information regarding splash and explosion animation 				   and how many frames its under.
 	1.1.2 startup.txt - Contains information of SwinGame splash screen in frames. 
 
 1.2 bundles folder
 	1.2.1 FileDialog.txt - Contains information on images, sound effect error sound. 
-	1.2.2 splash.txt - Contains information on loading all resources used by the 			   splash screen.
+	1.2.2 splash.txt - Contains information on loading all resources used by the splash screen.
 
 1.3 fonts folder
 	1.3.1 arial.ttf - Arial font
