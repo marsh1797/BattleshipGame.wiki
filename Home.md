@@ -30,7 +30,7 @@ Team:
 
 ## File Listing and Description
 
-### 1.Resources Folder
+### 1. Resources Folder
 1.1 animations folder 
 	1.1.1 splash.txt - Contains information regarding splash and explosion animation 				   and how many frames its under.
 	1.1.2 startup.txt - Contains information of SwinGame splash screen in frames. 
@@ -101,7 +101,7 @@ Team:
 1.9 SwinGame.ico - SwinGame icon
 
 
-2 lib folder 
+### 2. lib folder 
 2.1 godly folder 
 	2.1.1 libSGSDK.dylib - Swingame file extension from mac os x
 
@@ -140,7 +140,7 @@ Team:
 2.7 SwinGame.mdb - SwinGame databases
 
 
-3 bin folder 
+### 3. bin folder 
 3.1 Debug folder
 	3.1.1 Resources Folder (Refer to 1. Resources Folder above)
 	3.1.2 battleships.exe - Battleship Game application file
@@ -166,7 +166,7 @@ Team:
 	3.1.22 SwinGame.dll - Application extension file used by the operating system
 	3.1.23 zlib.dll - Application extension file used by the operating system
 
-4 src folder
+### 4. src folder
 4.1 Model Folder
 	4.1.1 AIHardPlayer.vb - Source code for AI player with a player level of Hard. 			     Incldudes actions performed by AI player.
 	4.1.2 AIMediumPlayer.vb - Source code for AI player with diffculty level of 			          Medium.Includes actions which are programmed for the AI 				  player.
@@ -205,14 +205,14 @@ Team:
 
 4.11 UtilityFunctions.vb - Source code which includes a number of utility methods for 			   drawing and interacting with the Mouse.
 
-5 build.sh - Shell Script file which builds all compiled files together.
+### 5. build.sh - Shell Script file which builds all compiled files together.
 
-6 clean.sh - Cleans out all debugged folders which were previously run on previous build.
+### 6. clean.sh - Cleans out all debugged folders which were previously run on previous build.
 
-7 contributors.txt - List of contributors to the project
+### 7. contributors.txt - List of contributors to the project
 
-8 out.txt ---------
+### 8. out.txt ---------
 
-9 README.md - Project running instructions
+### 9. README.md - Project running instructions
 
-10 run.sh - Runs the built files and debugs the game.
+### 10. run.sh - Runs the built files and debugs the game.
