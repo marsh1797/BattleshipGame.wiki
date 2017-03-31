@@ -11,6 +11,7 @@ Team:
 
 ### Functional Issues
 There is no back button to return to the main menu after clicking on the start button as shown in figure below.
-![](Battleships.jpg)
+
+![](https://github.com/marsh1797/BattleshipGame/blob/master/Battleships.jpg)
 
 
