@@ -32,6 +32,7 @@ Team:
 
 ### 1. Resources Folder
 1.1 animations folder 
+
 	1.1.1 splash.txt - Contains information regarding splash and explosion animation 				   and how many frames its under.
 	1.1.2 startup.txt - Contains information of SwinGame splash screen in frames. 
 
