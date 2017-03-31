@@ -24,7 +24,7 @@ Team:
 
 5.This game doesn't have a confirm popup box before user quits the game.
 
-6. Fleet direction can be changed to either horizontal or vertical by pressing on ARROW RIGHT and ARROW UP key. However, user is also able to press ARROW LEFT and ARROW DOWN key to change the direction which is not a good UI design.
+6.Fleet direction can be changed to either horizontal or vertical by pressing on ARROW RIGHT and ARROW UP key. However, user is also able to press ARROW LEFT and ARROW DOWN key to change the direction which is not a good UI design.
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/direction.jpg)
 
