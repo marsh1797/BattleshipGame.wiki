@@ -109,15 +109,19 @@ Team:
 
 ### 2. lib folder 
 2.1 godly folder 
+
 	2.1.1 libSGSDK.dylib - Swingame file extension from mac os x
 
 2.2 mac folder 
+
 	2.2.1 libSGSDK.dylib - Swingame file extension from mac os x
 
 2.3 sdl13 folder 
+
 	2.3.1 libSGSDK.dylib - Swingame file extension from mac os x
 
 2.4 win folder
+
 	2.4.1 jpeg.dll - Application extension file used by the operating system
 	2.4.2 libfreetype.dll - Application extension file used by the operating system
 	2.4.3 libogg-0.dll - Application extension file used by the operating system
@@ -125,7 +129,7 @@ Team:
 	2.4.5 libpng13.dll - Application extension file used by the operating system
 	2.4.6 libtiff-3.dll - Application extension file used by the operating system
 	2.4.7 libvorbis-0.dll - Application extension file used by the operating system
-	2.4.8 libvorbisfile-3.dll - Application extension file used by the operating 					system
+	2.4.8 libvorbisfile-3.dll - Application extension file used by the operating system
 	2.4.9 mikmod.dll - Application extension file used by the operating system
 	2.4.10 ogg.dll - Application extension file used by the operating system
 	2.4.11 SDL.dll - Application extension file used by the operating system
@@ -148,9 +152,10 @@ Team:
 
 ### 3. bin folder 
 3.1 Debug folder
+
 	3.1.1 Resources Folder (Refer to 1. Resources Folder above)
 	3.1.2 battleships.exe - Battleship Game application file
-	3.1.3 battleships.pdb - File created from source files during debugging of 				battleships
+	3.1.3 battleships.pdb - File created from source files during debugging of battleships
 	3.1.4 jpeg.dll - Application extension file used by the operating system
 	3.1.5 libfreetype.dll - Application extension file used by the operating system
 	3.1.6 libogg-0.dll - Application extension file used by the operating system
@@ -158,7 +163,7 @@ Team:
 	3.1.8 libpng13.dll - Application extension file used by the operating system
 	3.1.9 libtiff-3.dll - Application extension file used by the operating system
 	3.1.10 libvorbis-0.dll - Application extension file used by the operating system
-	3.1.11 libvorbisfile-3.dll - Application extension file used by the operating 					system
+	3.1.11 libvorbisfile-3.dll - Application extension file used by the operating system
 	3.1.12 mikmod.dll - Application extension file used by the operating system
 	3.1.13 ogg.dll - Application extension file used by the operating system
 	3.1.14 SDL.dll - Application extension file used by the operating system
@@ -174,42 +179,43 @@ Team:
 
 ### 4. src folder
 4.1 Model Folder
-	4.1.1 AIHardPlayer.vb - Source code for AI player with a player level of Hard. 			     Incldudes actions performed by AI player.
-	4.1.2 AIMediumPlayer.vb - Source code for AI player with diffculty level of 			          Medium.Includes actions which are programmed for the AI 				  player.
+
+	4.1.1 AIHardPlayer.vb - Source code for AI player with a player level of Hard. Incldudes actions performed by AI player.
+	4.1.2 AIMediumPlayer.vb - Source code for AI player with diffculty level of Medium.Includes actions which are programmed for the AI player.
 	4.1.3 AIOption.vb - Source code for selection of AI difficulty levels
 	4.1.4 AIPlayer.vb - Basic source code with actions mounted on for AI player.
 	4.1.5 AttackResult.vb - Source code for result of shot has been made in the game
-	4.1.6 BattleShipsGame.vb - Source code for the game where it adds two make sure 				   that both players ships are all deployed before 				   staring the game. Allows players to shootand swap 			           turns. Check if players are detroyed.
+	4.1.6 BattleShipsGame.vb - Source code for the game where it adds two make sure that both players ships are all deployed before staring the game. Allows players to shootand swap turns. Check if players are detroyed.
 	4.1.7 Direction.vb - Source code for orienting ship direction
-	4.1.8 ISeaGrid.vb - Source code which defines readonly interface of gird. Allows 			    player to see and attack opponents grid
-	4.1.9 Player.vb - Source code for player to have own grid and see enemy grid. 			  Also to check if ships are deployed or destroyed.
+	4.1.8 ISeaGrid.vb - Source code which defines readonly interface of gird. Allows player to see and attack opponents grid
+	4.1.9 Player.vb - Source code for player to have own grid and see enemy grid.Also to check if ships are deployed or destroyed.
 	4.1.10 ResultofAttack.vb - Source code to initialize result of attack.
 	4.1.11 SeaGrid.vb - Source code to define the grid which the ships are deployed.
-	4.1.12 SeaGridAdapter.vb - Source code t allow change of sea grid view. Allows 				 		  presented ship to change view into sea tile instead of 				   	   ship tile.	
+	4.1.12 SeaGridAdapter.vb - Source code t allow change of sea grid view. Allows presented ship to change view into sea tile instead of ship tile.	
 	4.1.13 Ship.vb - Source code of all ship details.
 	4.1.14 ShipName.vb - Source code in enum of ship names. 
-	4.1.15 Tile.vb - Source code for tile to know its location on the grid, if it is 			a ship or if it has been shot before.
+	4.1.15 Tile.vb - Source code for tile to know its location on the grid, if it is a ship or if it has been shot before.
 	4.1.16 TileView.vb - Source code in enum of the values visible for a given tile.
 
-4.2 DeploymentController.vb - Source code to get the ship that the mouse is currently 				over in the selection panel.
+4.2 DeploymentController.vb - Source code to get the ship that the mouse is currently over in the selection panel.
 
 4.3 DiscoveryController.vb - Source code which hanldes the battle phase.
 
-4.4 EndingGameContrller.vb - Source code responsible for managing the interactions at the 			     end
+4.4 EndingGameContrller.vb - Source code responsible for managing the interactions at the end
 
-4.5 GameController.vb - Source code responsibe for controlling the game, managing user 			input and displaying the current state of the game.
+4.5 GameController.vb - Source code responsibe for controlling the game, managing user input and displaying the current state of the game.
 
 4.6 GameLogic.vb - Source ceode which defines flow of the game or logics.
 
-4.7 GameResources.vb - Source code declaring and managing all resources used throughout 			game.
+4.7 GameResources.vb - Source code declaring and managing all resources used throughout game.
 
 4.8 GameState.vb - Source code which represents the state of te Battleships game play.
 
-4.9 HighScoreController.vb - Source code which controls displaying an collecting high 			     score data.
+4.9 HighScoreController.vb - Source code which controls displaying an collecting high score data.
 
-4.10 MenuController.vb - Source code which handles the user interactions from the menus					 in the game.
+4.10 MenuController.vb - Source code which handles the user interactions from the menus in the game.
 
-4.11 UtilityFunctions.vb - Source code which includes a number of utility methods for 			   drawing and interacting with the Mouse.
+4.11 UtilityFunctions.vb - Source code which includes a number of utility methods for drawing and interacting with the Mouse.
 
 ### 5. build.sh - Shell Script file which builds all compiled files together.
 
