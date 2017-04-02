@@ -217,17 +217,17 @@ Team:
 
 4.11 UtilityFunctions.vb - Source code which includes a number of utility methods for drawing and interacting with the Mouse.
 
-### 5. build.sh - Shell Script file which builds all compiled files together.
+ 5. build.sh - Shell Script file which builds all compiled files together.
 
-### 6. clean.sh - Cleans out all debugged folders which were previously run on previous build.
+ 6. clean.sh - Cleans out all debugged folders which were previously run on previous build.
 
-### 7. contributors.txt - List of contributors to the project
+ 7. contributors.txt - List of contributors to the project
 
-### 8. out.txt ---------
+ 8. out.txt ---------
 
-### 9. README.md - Project running instructions
+ 9. README.md - Project running instructions
 
-### 10. run.sh - Runs the built files and debugs the game.
+ 10. run.sh - Runs the built files and debugs the game.
 
 ## Unnecessary Files
 
