@@ -228,3 +228,5 @@ Team:
 ### 9. README.md - Project running instructions
 
 ### 10. run.sh - Runs the built files and debugs the game.
+
+## Unnecessary Files
