@@ -28,6 +28,8 @@ Team:
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/direction.jpg)
 
+***
+
 ## File Listing and Description
 
 ### 1. Resources Folder
@@ -246,37 +248,37 @@ The codes have been documented thoroughly as at the beginning of every vb file, 
 ## What Needs to be Done after Converting:
 Based on the functional issues stated above and the analysis of codes, changes in these areas must be made:
 
-1.GetShipMouseisOver() in DeploymentController.vb
+### 1.GetShipMouseisOver() in DeploymentController.vb
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/GetShipMouseisOver().jpg)
 During the deployment stage where the player can customize the position of their ships, this method is suppose to select the ship where the mouse is over. But in the game, the ship will only be selected when the player clicks on it.
 
-**Changes that need to be made: Allow the user to select the ship they want to position when the mouse hovers over it.**
+_**Changes that need to be made: Allow the user to select the ship they want to position when the mouse hovers over it.**_
 
-2. DoDeployClick() in DeploymentController.vb
+### 2. DoDeployClick() in DeploymentController.vb
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/DoDeployClick().jpg)
 This method is responsible for for positioning the ships based on where the mouse clicks. Instead, it places the ship 3 vertical squares away from where the mouse clicks. That means that, when the player wants to place their ships at the most outer squares, they have to click outside the grid.
 
-**Changes that need to be made: Make the mouse pointer in-sync with the fleet position that the player wants in the grid.**
+_**Changes that need to be made: Make the mouse pointer in-sync with the fleet position that the player wants in the grid.**_
 
-3. DrawEndofGame() in EndingGameController.vb 
+### 3. DrawEndofGame() in EndingGameController.vb 
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/DrawEndofGame().jpg)
 This method is responsible for displaying the whether the player wins or lose after finishing the game. However, as stated in the functional issues, sometimes, it does not display at all. But when it does, it only shows for about half a second.
 
-**Changes that need to be made: Make sure the win/lose state is always displayed and delayed for at least 4 seconds**
+_**Changes that need to be made: Make sure the win/lose state is always displayed and delayed for at least 4 seconds**_
 
-4. DrawDiscovery() in DiscoveryController.vb
+### 4. DrawDiscovery() in DiscoveryController.vb
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/DrawDiscovery().jpg)
 This method is responsible for displaying the number of shots, hits and splashes the player has made. Sometimes, it does not display correctly (as stated in functional issues above). 
 
-**Changes that need to be made: Ensure the number of shots, hits & splashes aligned with what is in the game board**
+_**Changes that need to be made: Ensure the number of shots, hits & splashes aligned with what is in the game board**_
 
-5. SaveScores() in HighScoreController.vb
+### 5. SaveScores() in HighScoreController.vb
 
 ![](https://github.com/marsh1797/BattleshipGame/blob/master/SaveScores().jpg)
 SaveScores() is responsible for saving the player's highscore and name to highscores.txt. However, they are not stored in the highscores.txt and when the player closes the game and goes back to look at the high score board, their name and score is not there. 
 
-**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**
+_**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**_
