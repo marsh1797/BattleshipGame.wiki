@@ -230,7 +230,3 @@ Team:
 ### 10. run.sh - Runs the built files and debugs the game.
 
 ## Unnecessary Files
-
-
-***
-![](https://github.com/marsh1797/BattleshipGame/blob/master/DoDeployClick().jpg)
