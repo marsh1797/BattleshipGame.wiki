@@ -233,4 +233,4 @@ Team:
 
 
 ***
-![] (https://github.com/marsh1797/BattleshipGame/blob/master/DoDeployClick().jpg)
+{https://github.com/marsh1797/BattleshipGame/blob/master/DoDeployClick().jpg}
