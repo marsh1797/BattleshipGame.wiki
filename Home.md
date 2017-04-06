@@ -278,7 +278,7 @@ _**Changes that need to be made: Ensure the number of shots, hits & splashes ali
 
 ### 5. SaveScores() in HighScoreController.vb
 
-![](wiki/images/SaveScores().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/master/images/SaveScores().jpg)
 SaveScores() is responsible for saving the player's highscore and name to highscores.txt. However, they are not stored in the highscores.txt and when the player closes the game and goes back to look at the high score board, their name and score is not there. 
 
 _**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**_
