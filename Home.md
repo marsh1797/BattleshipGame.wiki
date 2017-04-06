@@ -283,7 +283,7 @@ SaveScores() is responsible for saving the player's highscore and name to highsc
 
 _**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**_
 
-### 6. Possible New Features
+## Possible New Features
 * Include online duel for the game
 * Allow user to send message to the enemy
 * Include more game mode for battle ship such as 3 ship game, 5 ship game and 7 ship game
