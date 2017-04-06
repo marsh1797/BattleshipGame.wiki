@@ -282,3 +282,12 @@ _**Changes that need to be made: Ensure the number of shots, hits & splashes ali
 SaveScores() is responsible for saving the player's highscore and name to highscores.txt. However, they are not stored in the highscores.txt and when the player closes the game and goes back to look at the high score board, their name and score is not there. 
 
 _**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**_
+
+### 6. Possible New Features
+* Include online duel for the game
+* Allow user to send message to the enemy
+* Include more game mode for battle ship such as 3 ship game, 5 ship game and 7 ship game
+* Improve the graphic and include animation
+* Add countdown timer on the playing turn
+* Include an option for the user to view the rules and instructions.
+
