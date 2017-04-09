@@ -271,7 +271,7 @@ _**Changes that need to be made: Make sure the win/lose state is always displaye
 
 ### 4. DrawDiscovery() in DiscoveryController.vb
 
-![](https://github.com/marsh1797/BattleshipGame/blob/master/images/DrawDiscovery().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/588fa74ade7880b5f671321b86a00e1d631c7bbb/BattleshipGame_C%23/images/DrawDiscovery().jpg)
 This method is responsible for displaying the number of shots, hits and splashes the player has made. Sometimes, it does not display correctly (as stated in functional issues above). 
 
 _**Changes that need to be made: Ensure the number of shots, hits & splashes aligned with what is in the game board**_
