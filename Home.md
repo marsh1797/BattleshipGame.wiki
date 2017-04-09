@@ -250,21 +250,21 @@ Based on the functional issues stated above and the analysis of codes, changes i
 
 ### 1.GetShipMouseisOver() in DeploymentController.vb
 
-![](https://github.com/marsh1797/BattleshipGame/blob/master/images/GetShipMouseisOver().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/588fa74ade7880b5f671321b86a00e1d631c7bbb/BattleshipGame_C%23/images/GetShipMouseisOver().jpg)
 During the deployment stage where the player can customize the position of their ships, this method is suppose to select the ship where the mouse is over. But in the game, the ship will only be selected when the player clicks on it.
 
 _**Changes that need to be made: Allow the user to select the ship they want to position when the mouse hovers over it.**_
 
 ### 2. DoDeployClick() in DeploymentController.vb
 
-![](https://github.com/marsh1797/BattleshipGame/blob/master/images/DoDeployClick().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/588fa74ade7880b5f671321b86a00e1d631c7bbb/BattleshipGame_C%23/images/DoDeployClick().jpg)
 This method is responsible for for positioning the ships based on where the mouse clicks. Instead, it places the ship 3 vertical squares away from where the mouse clicks. That means that, when the player wants to place their ships at the most outer squares, they have to click outside the grid.
 
 _**Changes that need to be made: Make the mouse pointer in-sync with the fleet position that the player wants in the grid.**_
 
 ### 3. DrawEndofGame() in EndingGameController.vb 
 
-![](https://github.com/marsh1797/BattleshipGame/blob/master/images/DrawEndofGame().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/588fa74ade7880b5f671321b86a00e1d631c7bbb/BattleshipGame_C%23/images/DrawEndofGame().jpg)
 This method is responsible for displaying the whether the player wins or lose after finishing the game. However, as stated in the functional issues, sometimes, it does not display at all. But when it does, it only shows for about half a second.
 
 _**Changes that need to be made: Make sure the win/lose state is always displayed and delayed for at least 4 seconds**_
@@ -278,7 +278,7 @@ _**Changes that need to be made: Ensure the number of shots, hits & splashes ali
 
 ### 5. SaveScores() in HighScoreController.vb
 
-![](https://github.com/marsh1797/BattleshipGame/blob/master/images/SaveScores().jpg)
+![](https://github.com/marsh1797/BattleshipGame/blob/588fa74ade7880b5f671321b86a00e1d631c7bbb/BattleshipGame_C%23/images/SaveScores().jpg)
 SaveScores() is responsible for saving the player's highscore and name to highscores.txt. However, they are not stored in the highscores.txt and when the player closes the game and goes back to look at the high score board, their name and score is not there. 
 
 _**Changes that need to be made: Ensure the player's highscore & name keyed in is stored in highscore.txt and displayed even after the player closes the game**_
