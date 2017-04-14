@@ -6,3 +6,11 @@
 4. Improve the graphic and include animation
 5. Add countdown timer on the playing turn
 6. Include an option for the user to view the rules and instructions.
+7. Add mute button 
+8. Allow user to position ship with key press.
+9. Add timer to record the time taken for the player to win a game in the highscore board.
+10. Prompt user yes or no when quit is clicked.
+11. Add AI Player with level easy.
+12. Change background music.
+13. Add main menu selection on each page.
+14. Display the highest score during the game.
