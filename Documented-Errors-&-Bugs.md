@@ -8,41 +8,41 @@ Fix: Add the class name before the calling the function.
 Fix: Change the VK into lowercase.
 
 **4. SeaGridAdapter.cs**
-- Error: Array format
+* Error: Array format
 Fix: change () into []
 
--Public event EventHandler ISeaGrid.Changed;
+* Public event EventHandler ISeaGrid.Changed;
 change to Public event EventHandler Changed; because the object name format is incorrect.
 
--Error: wrong type was called, 'if (direction == direction.LeftRight) {...}
+* Error: wrong type was called, 'if (direction == direction.LeftRight) {...}
 fix: change the direction into Direction (enumerator class)
 
 
 **5.GameController.cs**
-Error: function "public GameController(){...}
+* Error: function "public GameController(){...}
 Fix: change to "static GameController(){...}
 Why: *The class is a static class.
 
 **6.UtilityFunctions.cs**
-Error: all type call Color doesn't exist
+* Error: all type call Color doesn't exist
 Fix: Include using SwinGameSDK library to enable the type.
 
 **7.GameLogic.cs**
-- Error: Can’t build the entire solution
+* Error: Can’t build the entire solution
 Fix: The main cause was by the template file we use, it already has a main cs which conflicts with battleship main cs file. By removing the template main file and the problem is fixed.
 
-- Error: Function that is being called inside the class is not recognise by the system
+* Error: Function that is being called inside the class is not recognise by the system
 Fix: Add the class name before the calling the function.
 
 **8.DeploymentController.cs**
--Error:'i = Conversion.Int(sn) - 1;' Conversion.Int doesn't exist
+* Error:'i = Conversion.Int(sn) - 1;' Conversion.Int doesn't exist
 Fix: Remove the conversion and use ((int)sn), the code converter generates a bad formula which is not recognise by the system.
 
 **9.GameResources.cs**
-- Error: return _Fonts(font);, the name _Fonts doesn’t exist in the current content.
+* Error: return _Fonts(font);, the name _Fonts doesn’t exist in the current content.
 Fix: Change the '(font)' to '[font]', wrong format was converted from the code converter.
 
--Error: Font obj = default(Font);
+* Error: Font obj = default(Font);
 		foreach (obj in _Fonts.Values) {
 			SwinGame.FreeFont(obj);
 Fix: define the object and its type in the for each statement.
@@ -51,7 +51,7 @@ Fix: define the object and its type in the for each statement.
 Fix: Remove the initializer
 
 **11. Player.cs**
-- Error: A field initializer cannot be reference the non-static method. eg.'private SeaGrid _playerGrid = new SeaGrid(_Ships);'
+* Error: A field initializer cannot be reference the non-static method. eg.'private SeaGrid _playerGrid = new SeaGrid(_Ships);'
 Fix: Remove the initializer
 
 **12. Error: the variable 'name' does not exist in the content**
@@ -59,48 +59,48 @@ Fix: parse in the name value when defining a method to get the value from the en
 public Ship Ship (ShipName name)
 
 **13. AIPlayer.cs**
-Error: The name swingame does not exist
-FIx: Include swingameSDK library.
+* Error: The name swingame does not exist
+Fix: Include swingameSDK library.
 
 **14. Error: Operator '!' cannot be applied t operand of type method group**
 Fix: include () after calling a method name to invoke the delegates.
 
 **15. Ship.cs**
-Error:_shipName cantoot convert to int
+* Error:_shipName cantoot convert to int
 Fix: format into integer
 
 **16.HighScoreController.cs**
-Error: s = _Scores.Item(i);,  array list is not recognise by the system
+* Error: s = _Scores.Item(i);,  array list is not recognise by the system
 Fix: remove '.Item' and also chage the () into [] to match C# format.
 
 
 **17. Player.cs**
-Error: Field 'Player._playerGrid' is never assigned to, and will always have its default value null
+* Error: Field 'Player._playerGrid' is never assigned to, and will always have its default value null**
 Fix: added _playerGrid = new SeaGrid (_Ships); into public Player(BattleShipsGame controller)
 
-(Line 191)
+* (Line 191)
 Fix: Added _shots += 1; to both cases (ResultOfAttack.Hit and ResultOfAttack.Miss)
 
-Bugs: Number of shots doesn’t add up in game (Shots=Splashes+Shots)
+* Bugs: Number of shots doesn’t add up in game (Shots=Splashes+Shots)
 Fix: Remove _shots += 1 in line 184 in internal AttackResult Shoot() function.
 
 **18. SeaGrid.cs**
-Error: Field 'SeaGrid._GameTiles' is never assigned to, and will always have its default value null 
+* Error: Field 'SeaGrid._GameTiles' is never assigned to, and will always have its default value null 
 Fix: added _GameTiles = new Tile[Width, Height]; into public SeaGrid(Dictionary<ShipName, Ship> ships)
 
-(Line 90)
+* (Line 90)
 Fix: Modified for loop variable.
 
 **19. Fix: Included SwingameSDK in all files except AIPlayer.cs in Model folder**
  
 **20. DeploymentController.cs**
-(Line 53, Line 57)
+* (Line 53, Line 57)
 Fix: Changed | to ||.
 
-(Line 77)
+* (Line 77)
 Fix: Changed "_currentDirection = Direction.LeftRight;" to "_currentDirection = Direction.UpDown;".
 
-(Line 104)
+* (Line 104)
 Fix: Changed "row = Convert.ToInt32(Math.Floor((mouse.Y) / (UtilityFunctions.CELL_HEIGHT + UtilityFunctions.CELL_GAP)));" to "row = Convert.ToInt32 (Math.Floor ((mouse.Y - UtilityFunctions.FIELD_TOP) / (UtilityFunctions.CELL_HEIGHT + UtilityFunctions.CELL_GAP)));".
 
 
