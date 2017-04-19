@@ -14,3 +14,6 @@
 12. Change background music.
 13. Add main menu selection on each page.
 14. Display the highest score during the game.
+15. Allow user to change grid color.
+16. Allow user to change grid size.
+17. Include multiple levels for user to win game sequencely
