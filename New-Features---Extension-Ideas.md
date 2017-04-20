@@ -17,3 +17,4 @@
 15. Allow user to change grid color.
 16. Allow user to change grid size.
 17. Include multiple levels for user to win game sequencely
+18. Display highscore of player when player is required to key in their name for the highscore board.
