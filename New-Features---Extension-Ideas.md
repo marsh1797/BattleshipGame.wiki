@@ -18,3 +18,5 @@
 16. Allow user to change grid size.
 17. Include multiple levels for user to win game sequencely
 18. Display score of player after game ends.
+19. Include tooltip when mouse hovers over a button (eg: hovers over randomize deployment of ship button, adds short description of what that button can do) 
+20. Displaying when it is the player's turn to make a move (eg: Your turn/AI's turn)
