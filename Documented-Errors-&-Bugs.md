@@ -73,6 +73,9 @@ Fix: format into integer
 * Error: s = _Scores.Item(i);,  array list is not recognise by the system
 Fix: remove '.Item' and also chage the () into [] to match C# format.
 
+**Bugs: Cannot save the highscores into highscores.txt which causes the highscore board to not display the past highscores made by the previous players.
+Fix: Added SaveScores() on line 207 in ReadHighScore().
+
 
 **17. Player.cs**
 * Error: Field 'Player._playerGrid' is never assigned to, and will always have its default value null**
