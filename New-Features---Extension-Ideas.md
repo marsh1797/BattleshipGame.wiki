@@ -22,3 +22,4 @@
 20. Displaying when it is the player's turn to make a move (eg: Your turn/AI's turn)
 21. Allow full-screen mode
 22. Increase number of space for highscore input (currently player can only key in 3 letters)
+23. Have a reset button while playing the game
